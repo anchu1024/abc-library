@@ -4,7 +4,7 @@ using namespace std;
 // 初期化: O(N)
 // 取得: O(1)
 
-// Comb c(int mod);で初期化
+// Comb c(int max_n, int mod);で初期化
 // c.nCr(int n, int r)
 // c.nPr(int n, int r)
 // c.nHr(int n, int r)
